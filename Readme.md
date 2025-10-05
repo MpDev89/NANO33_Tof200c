@@ -50,6 +50,7 @@ Setup consist in Arduino Nano33 IoT connected to TOF200C VL53L0X sensor and RGB 
 RGB pin1,3,4 require series 220Ω resistor.
 
 The scheme resume tables:
+
 ![Alt text](images/scheme.png)
 
 ## 🏗️ Software Toolchain Setup
@@ -60,7 +61,7 @@ The scheme resume tables:
 ## 📦 Github Setup
 Clone the repository:
 ```bash
-git clone https://github.com/MpDev89/ESP32_IoT.git
+git clone https://github.com/MpDev89/NANO33_Tof200c.git
 cd project-name
 ```
 ## 🗒️ Results
